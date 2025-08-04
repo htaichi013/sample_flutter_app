@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "app.dev",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--debug",
+                // "--profile",
+                // "--release",
+                "--dart-define=flavor=development",
+            ]
+        },
+        {
+            "name": "app.stg",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--debug",
+                // "--profile",
+                "--dart-define=flavor=staging",
+            ]
+        },
+        {
+            "name": "app.prod",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--debug",
+                // "--release",
+                "--dart-define=flavor=production",
+            ]
+        },
+    ]
+}
